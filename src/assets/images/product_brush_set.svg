@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#FAF5F6"/>
+  <ellipse cx="300" cy="496" rx="170" ry="20" fill="#24171B" fill-opacity="0.08"/>
+  <defs>
+    <linearGradient id="brushHandle" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7DCE2"/>
+      <stop offset="100%" stop-color="#E7B8C5"/>
+    </linearGradient>
+    <linearGradient id="ferrule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F0CFC4"/>
+      <stop offset="50%" stop-color="#D49A89"/>
+      <stop offset="100%" stop-color="#B07261"/>
+    </linearGradient>
+  </defs>
+  <!-- Large Powder Brush (Center-Left) -->
+  <g transform="rotate(-10 220 300)">
+    <path d="M174 178C174 126 196 96 220 96C244 96 266 126 266 178H174Z" fill="#8E675C"/>
+    <path d="M180 178C180 138 198 110 220 110C242 110 260 138 260 178H180Z" fill="#BA8E80" fill-opacity="0.45"/>
+    <rect x="192" y="176" width="56" height="62" rx="6" fill="url(#ferrule)"/>
+    <rect x="198" y="238" width="44" height="236" rx="22" fill="url(#brushHandle)" stroke="#DFC0C8" stroke-width="2"/>
+  </g>
+  <!-- Medium Angled Blush Brush (Center-Right) -->
+  <g transform="rotate(8 330 310)">
+    <path d="M294 196C294 152 316 126 346 138C358 144 366 168 366 196H294Z" fill="#7D584F"/>
+    <rect x="304" y="196" width="52" height="54" rx="6" fill="url(#ferrule)"/>
+    <rect x="310" y="250" width="40" height="222" rx="20" fill="url(#brushHandle)" stroke="#DFC0C8" stroke-width="2"/>
+  </g>
+  <!-- Beauty Blender Sponge (Front Right) -->
+  <path d="M430 356C448 356 474 402 474 434C474 464 454 480 430 480C406 480 386 464 386 434C386 402 412 356 430 356Z" fill="#D86B85"/>
+  <ellipse cx="416" cy="420" rx="10" ry="22" transform="rotate(14 416 420)" fill="#FFFFFF" fill-opacity="0.22"/>
+</svg>

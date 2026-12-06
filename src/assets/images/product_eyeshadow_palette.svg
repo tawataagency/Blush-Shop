@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#FAF5F6"/>
+  <ellipse cx="300" cy="498" rx="195" ry="20" fill="#24171B" fill-opacity="0.08"/>
+  <!-- Open Palette Lid (Top) -->
+  <rect x="115" y="92" width="370" height="186" rx="24" fill="#2B1B1F"/>
+  <rect x="133" y="108" width="334" height="154" rx="16" fill="#E7DFE1"/>
+  <path d="M160 112L230 258H182L136 164V112H160Z" fill="#FFFFFF" fill-opacity="0.45"/>
+  <!-- Hinge -->
+  <rect x="145" y="274" width="310" height="12" rx="6" fill="#D49A89"/>
+  <!-- Palette Base (Bottom) -->
+  <rect x="115" y="284" width="370" height="196" rx="24" fill="#3A2328"/>
+  <rect x="131" y="300" width="338" height="164" rx="16" fill="#F3E6E9"/>
+  <!-- 8 Eyeshadow Pans (2 rows x 4 cols, natural nude & rose-gold tones) -->
+  <rect x="148" y="316" width="66" height="60" rx="10" fill="#F2DFD3"/>
+  <rect x="228" y="316" width="66" height="60" rx="10" fill="#E6B8A2"/>
+  <rect x="308" y="316" width="66" height="60" rx="10" fill="#D58A8B"/>
+  <rect x="388" y="316" width="66" height="60" rx="10" fill="#C97378"/>
+  <rect x="148" y="390" width="66" height="60" rx="10" fill="#D8A48F"/>
+  <rect x="228" y="390" width="66" height="60" rx="10" fill="#B56E6E"/>
+  <rect x="308" y="390" width="66" height="60" rx="10" fill="#8C4A52"/>
+  <rect x="388" y="390" width="66" height="60" rx="10" fill="#5A2E35"/>
+  <!-- Subtle Shimmer Highlights -->
+  <circle cx="246" cy="332" r="6" fill="#FFFFFF" fill-opacity="0.4"/>
+  <circle cx="326" cy="332" r="6" fill="#FFFFFF" fill-opacity="0.35"/>
+</svg>

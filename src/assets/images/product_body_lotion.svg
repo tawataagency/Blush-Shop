@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#FAF5F6"/>
+  <ellipse cx="300" cy="496" rx="135" ry="18" fill="#24171B" fill-opacity="0.08"/>
+  <defs>
+    <linearGradient id="lotionBody" x1="210" y1="190" x2="390" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF5F7"/>
+      <stop offset="100%" stop-color="#F2D8E0"/>
+    </linearGradient>
+  </defs>
+  <!-- Lotion Pump -->
+  <rect x="284" y="92" width="32" height="46" rx="6" fill="#FFFFFF" stroke="#DFC7CF" stroke-width="2"/>
+  <rect x="244" y="88" width="76" height="18" rx="9" fill="#FFFFFF" stroke="#DFC7CF" stroke-width="2"/>
+  <rect x="268" y="138" width="64" height="30" rx="8" fill="#D49A89"/>
+  <!-- Soft Matte Pump Bottle -->
+  <rect x="208" y="168" width="184" height="314" rx="44" fill="url(#lotionBody)" stroke="#DFC7CF" stroke-width="2"/>
+  <rect x="228" y="198" width="16" height="248" rx="8" fill="#FFFFFF" fill-opacity="0.6"/>
+  <!-- Botanical Leaf Emblem -->
+  <rect x="242" y="266" width="116" height="128" rx="18" fill="#FFFFFF" fill-opacity="0.88"/>
+  <path d="M300 286C314 300 314 322 300 336C286 322 286 300 300 286Z" fill="#1F6E5D" fill-opacity="0.85"/>
+  <line x1="264" y1="354" x2="336" y2="354" stroke="#2B1B1F" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="276" y1="372" x2="324" y2="372" stroke="#B43B5B" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

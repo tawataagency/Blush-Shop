@@ -1,0 +1,8 @@
+{
+  "name": "بلاش شاپ",
+  "description": "پیش‌نمایش فروشگاه اینترنتی بلاش شاپ— فروش انواع محصولات آرایشی، بهداشتی و مراقبت از پوست و مو",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

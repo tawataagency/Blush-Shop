@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#FAF5F6"/>
+  <ellipse cx="240" cy="492" rx="85" ry="16" fill="#24171B" fill-opacity="0.08"/>
+  <ellipse cx="380" cy="492" rx="60" ry="14" fill="#24171B" fill-opacity="0.07"/>
+  <defs>
+    <linearGradient id="mascTube" x1="185" y1="210" x2="295" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3A2328"/>
+      <stop offset="50%" stop-color="#24171B"/>
+      <stop offset="100%" stop-color="#140C0E"/>
+    </linearGradient>
+    <linearGradient id="roseMetal" x1="185" y1="140" x2="295" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F1D0C5"/>
+      <stop offset="55%" stop-color="#D79B8A"/>
+      <stop offset="100%" stop-color="#B07261"/>
+    </linearGradient>
+  </defs>
+  <!-- Main Mascara Tube -->
+  <rect x="190" y="205" width="100" height="276" rx="22" fill="url(#mascTube)"/>
+  <rect x="190" y="160" width="100" height="54" rx="12" fill="url(#roseMetal)"/>
+  <rect x="204" y="220" width="14" height="240" rx="7" fill="#FFFFFF" fill-opacity="0.1"/>
+  <!-- Delicate Accent Band -->
+  <rect x="190" y="255" width="100" height="6" fill="#D79B8A" fill-opacity="0.8"/>
+  <!-- Wand & Silicone Bristles -->
+  <rect x="342" y="110" width="76" height="106" rx="18" fill="url(#roseMetal)"/>
+  <rect x="373" y="216" width="14" height="150" rx="4" fill="#2B1B1F"/>
+  <!-- Curved Bristle Head -->
+  <ellipse cx="380" cy="418" rx="18" ry="56" fill="#1C1114"/>
+  <line x1="358" y1="382" x2="402" y2="382" stroke="#1C1114" stroke-width="5" stroke-linecap="round"/>
+  <line x1="355" y1="398" x2="405" y2="398" stroke="#1C1114" stroke-width="5" stroke-linecap="round"/>
+  <line x1="354" y1="414" x2="406" y2="414" stroke="#1C1114" stroke-width="5" stroke-linecap="round"/>
+  <line x1="355" y1="430" x2="405" y2="430" stroke="#1C1114" stroke-width="5" stroke-linecap="round"/>
+  <line x1="358" y1="446" x2="402" y2="446" stroke="#1C1114" stroke-width="5" stroke-linecap="round"/>
+  <line x1="364" y1="462" x2="396" y2="462" stroke="#1C1114" stroke-width="5" stroke-linecap="round"/>
+</svg>
